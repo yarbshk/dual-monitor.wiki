@@ -13,6 +13,7 @@ $ mv .dual-monitor ~/
     ```bash
     $ sudo chmod +x .dual-monitor
     ```
+3. Kill processes that occupy the `5900` and `5901` ports.
 
 ### How to use
 1. **See the docs at first** (the following command prints a manual):
